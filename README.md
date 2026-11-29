@@ -20,6 +20,8 @@ Capital Youth Expo 2026 · Innovation Sprint · Track: Open Innovation
 
 [**Live demo**](https://dishly.wyibe.com) · [Demo video](https://drive.google.com/file/d/1lti32jPSO1U7jK-d_qD-lGA0wDKEVz94/view?usp=sharing) · [Slides](https://docs.google.com/presentation/d/16CIKbwcezqtHYKfCHOJZj--CT4k0UAnX/edit?usp=sharing) · [Watch the demos](#see-it-in-action) · [Screenshots](#screens) · [How it works](docs/DESIGN.md) · [Run it locally](#run-it-locally)
 
+**Demo login** for [dishly.wyibe.com/login](https://dishly.wyibe.com/login): `daniyalhero07@gmail.com` / `Puyapuya@123`
+
 </div>
 
 ---
