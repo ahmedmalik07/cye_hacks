@@ -19,7 +19,7 @@
     "@react-three/fiber": "^9.8.2",
     "bcryptjs": "^3.0.3",
     "clsx": "^2.1.1",
-    "lucide-react": "0.460.0",
+    "lucide-react": "1.80.0",
     "nanoid": "^5.1.16",
     "next": "16.4.6",
     "prisma": "^6.19.3",
